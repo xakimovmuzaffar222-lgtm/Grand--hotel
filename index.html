@@ -1,0 +1,111 @@
+
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GRAND ROYAL HOTEL</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h2>GRAND ROYAL</h2>
+        <nav>
+            <a href="#home">Bosh sahifa</a>
+            <a href="#rooms">Xonalar</a>
+            <a href="#about">Biz haqimizda</a>
+            <a href="#booking">Bron qilish</a>
+            <a href="#contact">Aloqa</a>
+        </nav>
+    </header>
+
+    <section class="hero" id="home">
+        <div>
+            <h1>GRAND ROYAL HOTEL</h1>
+            <p>Hashamat va qulaylikning mukammal uyg‘unligi</p>
+            <a href="#rooms" class="btn">Xonalarni ko‘rish</a>
+        </div>
+    </section>
+
+    <section id="about">
+        <h2>Biz haqimizda</h2>
+        <p>GRAND ROYAL — siz uchun qulaylik, sifat va unutilmas dam olish maskani.</p>
+    </section>
+
+    <section id="rooms">
+        <h2>Bizning hashamatli xonalarimiz</h2>
+
+        <div class="room">
+            <img src="https://images.unsplash.com/photo-1611892440504-42a792e24d32">
+            <h3>Deluxe Room</h3>
+            <p>Qulay va zamonaviy xona</p>
+            <h4>500 000 so'm</h4>
+            <button onclick="bookRoom('Deluxe Room')">Bron qilish</button>
+        </div>
+
+        <div class="room">
+            <img src="https://images.unsplash.com/photo-1616486338812-3dadae4b4ace">
+            <h3>Royal Suite</h3>
+            <p>Hashamatli premium xona</p>
+            <h4>900 000 so'm</h4>
+            <button onclick="bookRoom('Royal Suite')">Bron qilish</button>
+        </div>
+
+        <div class="room">
+            <img src="https://images.unsplash.com/photo-1590490360182-c33d57733427">
+            <h3>Luxury Room</h3>
+            <p>Maxsus qulaylik va dizayn</p>
+            <h4>750 000 so'm</h4>
+            <button onclick="bookRoom('Luxury Room')">Bron qilish</button>
+        </div>
+    </section>
+
+    <!-- BRON QILISH BO'LIMI -->
+
+    <section id="booking">
+        <h2>Xonani bron qilish</h2>
+
+        <form id="bookingForm">
+
+            <input type="text" id="name"
+            placeholder="Ism va familiyangiz" required>
+
+            <input type="tel" id="phone"
+            placeholder="Telefon raqamingiz" required>
+
+            <select id="room" required>
+                <option value="">Xona turini tanlang</option>
+                <option>Deluxe Room</option>
+                <option>Royal Suite</option>
+                <option>Luxury Room</option>
+            </select>
+
+            <label>Kelish sanasi</label>
+            <input type="date" id="checkin" required>
+
+            <label>Ketish sanasi</label>
+            <input type="date" id="checkout" required>
+
+            <button type="submit">BRON QILISH</button>
+
+        </form>
+
+        <p id="result"></p>
+    </section>
+
+    <section id="contact">
+        <h2>Biz bilan bog‘laning</h2>
+        <p>Telefon: +998 90 000 00 00</p>
+    </section>
+
+<button onclick="showAdmin()">ADMIN PANEL</button>
+
+    <footer>
+        © 2026 GRAND ROYAL HOTEL
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,282 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+    scroll-behavior: smooth;
+}
+
+body {
+    background: #111;
+    color: white;
+}
+
+/* HEADER */
+
+header {
+    width: 100%;
+    padding: 22px 7%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #080808;
+    border-bottom: 1px solid #c5a15b;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+header h2 {
+    color: #d4af63;
+    letter-spacing: 3px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 22px;
+    transition: .3s;
+}
+
+nav a:hover {
+    color: #d4af63;
+}
+
+/* BOSH SAHIFA */
+
+.hero {
+    min-height: 85vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 30px;
+    background:
+    linear-gradient(rgba(0,0,0,.55),rgba(0,0,0,.75)),
+    url("https://images.unsplash.com/photo-1566073771259-6a8506099945");
+    background-size: cover;
+    background-position: center;
+}
+
+.hero h1 {
+    font-size: 55px;
+    color: #e5c47b;
+    margin-bottom: 20px;
+    letter-spacing: 4px;
+}
+
+.hero p {
+    font-size: 20px;
+    margin-bottom: 35px;
+}
+
+.btn {
+    display: inline-block;
+    padding: 15px 35px;
+    background: #c5a15b;
+    color: black;
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 5px;
+    transition: .3s;
+}
+
+.btn:hover {
+    background: white;
+    transform: scale(1.05);
+}
+
+/* BO'LIMLAR */
+
+section:not(.hero) {
+    padding: 80px 7%;
+    text-align: center;
+}
+
+section h2 {
+    color: #d4af63;
+    font-size: 35px;
+    margin-bottom: 30px;
+}
+
+/* XONALAR */
+
+#rooms {
+    background: #151515;
+}
+
+.room {
+    display: inline-block;
+    vertical-align: top;
+    background: #222;
+    border: 1px solid #8e7440;
+    padding: 18px;
+    margin: 15px;
+    width: 300px;
+    border-radius: 12px;
+    transition: .3s;
+}
+
+.room:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 10px 30px #c5a15b30;
+}
+
+.room img {
+    width: 100%;
+    height: 190px;
+    object-fit: cover;
+    border-radius: 8px;
+    margin-bottom: 15px;
+}
+
+.room h3 {
+    color: #e5c47b;
+    margin-bottom: 12px;
+}
+
+.room p {
+    color: #ccc;
+}
+
+.room h4 {
+    color: #d4af63;
+    margin: 18px;
+    font-size: 20px;
+}
+
+.room button,
+#bookingForm button {
+    background: #c5a15b;
+    color: black;
+    border: none;
+    padding: 13px 25px;
+    cursor: pointer;
+    border-radius: 5px;
+    font-weight: bold;
+    transition: .3s;
+}
+
+.room button:hover,
+#bookingForm button:hover {
+    background: white;
+    transform: scale(1.04);
+}
+
+/* BRON QILISH */
+
+#booking {
+    background: #0b0b0b;
+}
+
+#bookingForm {
+    max-width: 500px;
+    margin: auto;
+    padding: 30px;
+    background: #202020;
+    border: 1px solid #b99b55;
+    border-radius: 12px;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+#bookingForm input,
+#bookingForm select {
+    width: 100%;
+    padding: 14px;
+    background: #111;
+    border: 1px solid #8e7440;
+    color: white;
+    border-radius: 5px;
+    outline: none;
+}
+
+#bookingForm input:focus,
+#bookingForm select:focus {
+    border-color: #e5c47b;
+}
+
+#bookingForm label {
+    text-align: left;
+    color: #d4af63;
+}
+
+#bookingForm button {
+    padding: 15px;
+    font-size: 16px;
+}
+
+#result {
+    margin-top: 20px;
+    color: #e5c47b;
+}
+
+/* ALOQA */
+
+#contact p {
+    margin: 12px;
+    color: #ddd;
+}
+
+/* ADMIN TUGMASI */
+
+body > button {
+    display: block;
+    margin: 25px auto;
+    padding: 13px 25px;
+    background: #c5a15b;
+    border: none;
+    border-radius: 5px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+/* FOOTER */
+
+footer {
+    padding: 25px;
+    text-align: center;
+    background: #080808;
+    color: #d4af63;
+    border-top: 1px solid #8e7440;
+}
+
+/* TELEFON UCHUN */
+
+@media (max-width: 768px) {
+    header {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    nav {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+    }
+
+    nav a {
+        margin: 0;
+    }
+
+    .hero h1 {
+        font-size: 34px;
+    }
+
+    .hero p {
+        font-size: 16px;
+    }
+
+    section h2 {
+        font-size: 27px;
+    }
+
+    .room {
+        width: 100%;
+        max-width: 350px;
+        margin: 12px auto;
+    }
+}
